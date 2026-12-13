@@ -1,0 +1,15 @@
+{
+  "name": "snug-planner-skills",
+  "description": "Skills that let an AI assistant work with your Snug Planner to-dos, events and projects.",
+  "owner": {
+    "name": "Ruben Heeren",
+    "url": "https://snugstudio.dev"
+  },
+  "plugins": [
+    {
+      "name": "snug-planner-skills",
+      "source": "./",
+      "description": "Skills for Snug Planner: work through today's to-dos one at a time, and turn your email inbox into Snug to-dos, events and pages."
+    }
+  ]
+}

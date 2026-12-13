@@ -1,0 +1,13 @@
+{
+  "name": "snug-planner-skills",
+  "version": "0.2.0",
+  "description": "Skills for Snug Planner: work through today's to-dos one at a time, and turn your email inbox into Snug to-dos, events and pages.",
+  "author": {
+    "name": "Ruben Heeren",
+    "url": "https://snugstudio.dev"
+  },
+  "homepage": "https://snugplanner.com",
+  "repository": "https://github.com/RubenHeeren/snug-planner-skills",
+  "license": "MIT",
+  "keywords": ["snug-planner", "to-do", "productivity", "inbox-zero", "mcp"]
+}

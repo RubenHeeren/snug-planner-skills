@@ -1,0 +1,30 @@
+# Line endings: every text file is stored and checked out with LF, on Windows, macOS, Linux and
+# CI alike, whatever each machine's own git config says. Windows-only scripts keep CRLF.
+* text=auto eol=lf
+
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Never touch binaries. text=auto already detects them; these make it explicit.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.pdf binary
+*.zip binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.mp3 binary
+*.mp4 binary
+*.wav binary
+*.aac binary
+*.dll binary
+*.exe binary
+*.keystore binary
+*.jks binary
+*.p12 binary
