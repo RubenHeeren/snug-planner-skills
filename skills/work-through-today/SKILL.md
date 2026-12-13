@@ -48,7 +48,20 @@ Show one short table of today's to-dos, in the order you will take them:
 2. Then personal to-dos without a time, in the order the tool returned them.
 3. Then project to-dos, in their board order.
 
-Each row has the time, the to-do's name as a link, and its project if it has one. Use the exact link the tool returns. Show a time only for a personal to-do. The time on a project to-do is usually just the day it was planned for, so it would read as an appointment that isn't one. Leave its time cell empty.
+The table has these columns, in this order: Key, Time, To-do and Project.
+
+- **Key** is the to-do's key from the tool, such as `TH-TODO-3` or `SP-12`, as a link to the to-do. Use the exact link the tool returns. The key is short, so the link is easy to spot and click.
+- **To-do** is the to-do's name, as plain text.
+- **Project** is the project's name, or empty for a personal to-do.
+
+For example:
+
+| Key | Time | To-do | Project |
+|---|---|---|---|
+| [TH-TODO-3](https://...) | 09:30 | Call the dentist | |
+| [SP-12](https://...) | | Write the Q3 summary | Work |
+
+Show a time only for a personal to-do. The time on a project to-do is usually just the day it was planned for, so it would read as an appointment that isn't one. Leave its time cell empty.
 
 If nothing is due today and nothing is overdue, say so and stop.
 
