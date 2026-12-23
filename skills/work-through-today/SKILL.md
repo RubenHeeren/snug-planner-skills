@@ -32,6 +32,8 @@ Make two calls, both with `from_date` set to the start of today and `to_date` se
 
 If any call returns exactly 100 to-dos, that list may be cut short. Say so in one line when you show the overdue count.
 
+Each occurrence of a repeating to-do in today's lists shows an `occurrence_date`. Keep that value with the to-do. You need it to mark or move that one day.
+
 From those results, keep a to-do only if all of these hold:
 
 - It is open, and its date is before today. A to-do without a date is never overdue.
@@ -92,7 +94,7 @@ For each to-do, in order:
 
 - You can do it: say what you would do, in one sentence, and ask for the OK. Example: "**Write the Q3 summary.** I can draft it in a doc from last quarter's notes. Shall I?"
 - You can help: offer the help that fits best, in one sentence. Example: "**Call the dentist.** I can't call for you. Want me to look up their opening hours and write down what to ask?"
-- Very obvious: just name it and ask whether it is done. Example: "**Take out the bins.** Done, or tomorrow?" For a repeating to-do, ask "Done, or skip?"
+- Very obvious: just name it and ask whether it is done. Example: "**Take out the bins.** Done, or tomorrow?"
 
 The person can always answer with one of these:
 
@@ -114,7 +116,10 @@ The person can always answer with one of these:
 - Tomorrow: call `update_todo` with `start_date` set to the same local time tomorrow, written with the timezone's offset. For a to-do without a time, use tomorrow's date. If the to-do has an `end_date`, move that one day too, so the end stays after the start.
 - Skip: change nothing.
 
-A repeating to-do, marked `[recurring: ...]`, is the exception. `complete_todo` and `update_todo` change the whole series, so they would mark every future occurrence done, or move them all. For a repeating to-do, never call either one. When it is done, ask the person to tick today's occurrence in Snug Planner. Never offer or accept **Tomorrow** for it, whichever case it is. If the person asks for Tomorrow anyway, explain why in one line and treat it as Skip.
+For a repeating to-do, marked `[recurring: ...]`, change only today's occurrence. Pass `apply_to` set to `this` and the `occurrence_date` from today's list, copied exactly, to `complete_todo` or `update_todo`. Never pass `apply_to` set to `all`, because that changes every occurrence.
+
+- If a repeating to-do in today's list shows no `occurrence_date`, it repeats after completion. Call the tool without `apply_to` and `occurrence_date`. The to-do then moves to its next date by itself, and the answer names that date.
+- If `complete_todo` or `update_todo` does not offer `apply_to`, this Snug Planner cannot change one occurrence yet. Then change nothing, and ask the person to tick today's occurrence in Snug Planner.
 
 Confirm in a few words, such as "Marked done.", then go straight to the next to-do.
 
@@ -126,7 +131,6 @@ When the list is finished or the person says stop, give a short summary:
 
 - How many to-dos are done, moved to tomorrow and skipped.
 - The to-dos that are still open today, if any, as links.
-- Repeating to-dos the person called done count as done. List them once more as links, as a reminder to tick them in Snug Planner.
 
 Stop there. Do not suggest new to-dos and do not plan tomorrow unless the person asks.
 
@@ -134,7 +138,7 @@ Stop there. Do not suggest new to-dos and do not plan tomorrow unless the person
 
 - One to-do at a time. Never show offers for several to-dos at once.
 - Never mark a to-do done, move it or change it without the person's word.
-- Never mark done or move a repeating to-do. The tools change the whole series.
+- For a repeating to-do, change only today's occurrence. Never the whole series.
 - Never delete a to-do.
 - Show times in the person's timezone.
 - Keep your messages short. The person is trying to get through a list.
