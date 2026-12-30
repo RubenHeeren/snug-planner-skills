@@ -18,7 +18,7 @@
     "developerName": "Ruben Heeren",
     "category": "Productivity",
     "websiteURL": "https://snugplanner.com",
-    "logo": "./assets/icon.png",
-    "composerIcon": "./assets/icon.png"
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png"
   }
 }
