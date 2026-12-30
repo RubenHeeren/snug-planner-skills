@@ -34,7 +34,12 @@ Download the folder of the skill you want from `skills/`, zip it, and upload the
 
 ### ChatGPT
 
-Add the skill folder as a skill in ChatGPT. ChatGPT's own guide explains how: [Build skills](https://learn.chatgpt.com/docs/build-skills).
+On ChatGPT web (including Free), standalone skills are not available, so install the skills as a plugin archive:
+
+1. Create a `.zip` with `plugin.json`, `assets/`, and `skills/` at the zip root.
+2. In ChatGPT, go to **Plugins** > **Add** > **Upload plugin archive**, upload the zip, and select **+ Connect**.
+
+In the ChatGPT desktop app, Codex CLI, or IDE extension, you can also add a skill folder directly. See ChatGPT's guide: [Build skills](https://learn.chatgpt.com/docs/build-skills).
 
 ### Other assistants
 
@@ -55,7 +60,7 @@ work-through-today asks before it sends, posts, pays or deletes anything, and it
 | Assistant | work-through-today | email-to-snug |
 |---|---|---|
 | Claude Code | Yes | Yes |
-| ChatGPT | Not yet | Not yet |
+| ChatGPT | Yes | Yes |
 
 A smaller or open model may follow the safety rules less well. Test email-to-snug on a mailbox you don't mind first.
 
