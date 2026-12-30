@@ -30,13 +30,16 @@ The skill works on one inbox. Claude's Gmail connector holds one Google account 
 
 ### Claude apps
 
-Download the folder of the skill you want from `skills/`, zip it, and upload the zip under **Skills** in Claude's settings.
+Download the ready-to-upload zip for the skill you want, then upload it under **Skills** in Claude's settings:
+
+- [work-through-today.zip](https://github.com/RubenHeeren/snug-planner-skills/releases/latest/download/work-through-today.zip)
+- [email-to-snug.zip](https://github.com/RubenHeeren/snug-planner-skills/releases/latest/download/email-to-snug.zip)
 
 ### ChatGPT
 
 On ChatGPT web (including Free), standalone skills are not available, so install the skills as a plugin archive:
 
-1. Create a `.zip` with `plugin.json`, `assets/`, and `skills/` at the zip root.
+1. Download [snug-planner-skills-chatgpt.zip](https://github.com/RubenHeeren/snug-planner-skills/releases/latest/download/snug-planner-skills-chatgpt.zip).
 2. In ChatGPT, go to **Plugins** > **Add** > **Upload plugin archive**, upload the zip, and select **+ Connect**.
 
 In the ChatGPT desktop app, Codex CLI, or IDE extension, you can also add a skill folder directly. See ChatGPT's guide: [Build skills](https://learn.chatgpt.com/docs/build-skills).
