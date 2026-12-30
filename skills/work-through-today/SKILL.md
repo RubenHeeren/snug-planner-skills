@@ -7,7 +7,7 @@ description: Work through today's Snug Planner to-dos with the person, one at a 
 
 Go through the person's to-dos for today, one at a time. For each one, do it, help with it, or move on. The goal is a day where every to-do is done, moved or consciously skipped.
 
-This skill needs the Snug Planner connector. If its tools, such as `list_todos`, are not available, say so in one line. Tell the person to connect it: in Snug Planner, go to **Settings** > **AI Integrations** > **Copy link**, then add that link as a connector in this assistant. Then stop.
+This skill needs the Snug Planner connector. If its tools, such as `list_todos`, are not available, say so in one line. Ask the person to connect Snug Planner in their assistant, then stop.
 
 ## 1. Find the person
 

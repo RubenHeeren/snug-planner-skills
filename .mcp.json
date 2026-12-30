@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "snug-planner": {
+      "type": "http",
+      "url": "https://api.snugplanner.com/mcp"
+    }
+  }
+}

@@ -13,7 +13,7 @@ The emails that need nothing go first, as one pile with one OK. Then the emails 
 
 This skill needs two connectors:
 
-- **Snug Planner.** If its tools, such as `add_todo`, are not available, tell the person to connect it: in Snug Planner, go to **Settings** > **AI Integrations** > **Copy link**, then add that link as a connector in this assistant.
+- **Snug Planner.** If its tools, such as `add_todo`, are not available, tell the person to connect Snug Planner in their assistant.
 - **A mail connector**, such as Gmail or Outlook. It must be able to list and read the inbox. If none is connected, say so and name the mail connectors this assistant offers, if you know them.
 
 If either one is missing, stop after saying what to connect. If more than one Snug Planner connector is available, ask once which one to use.

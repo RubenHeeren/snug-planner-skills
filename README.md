@@ -12,7 +12,7 @@ The skills use the open [Agent Skills](https://agentskills.io) format, so any as
 ## What you need
 
 - A Snug Planner account.
-- The Snug Planner connector in your assistant. In Snug Planner, go to **Settings** > **AI Integrations** > **Copy link**. Then add that link as a connector in your assistant, and sign in.
+- The Snug Planner connector (included in this plugin's `.mcp.json`, or connect Snug Planner in your assistant and sign in).
 - For email-to-snug, a mail connector too, such as Gmail or Outlook.
 
 ### More than one email account
